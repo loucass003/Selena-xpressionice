@@ -560,12 +560,12 @@
 }
 
 .u-section-6 .u-sheet-1 {
-  min-height: 512px;
+  min-height: 858px;
 }
 
 .u-section-6 .u-layout-wrap-1 {
   margin-top: 87px;
-  margin-bottom: 58px;
+  margin-bottom: 0;
 }
 
 .u-section-6 .u-layout-cell-1 {
@@ -607,9 +607,15 @@
   margin: 17px 0 0 9px;
 }
 
+.u-section-6 .u-image-2 {
+  width: 396px;
+  height: 194px;
+  margin: 87px auto 60px 0;
+}
+
 @media (max-width: 1199px) {
   .u-section-6 .u-sheet-1 {
-    min-height: 500px;
+    min-height: 794px;
   }
 
   .u-section-6 .u-layout-cell-1 {
@@ -635,7 +641,7 @@
 
 @media (max-width: 991px) {
   .u-section-6 .u-sheet-1 {
-    min-height: 259px;
+    min-height: 591px;
   }
 
   .u-section-6 .u-layout-cell-1 {
@@ -672,7 +678,7 @@
 
 @media (max-width: 767px) {
   .u-section-6 .u-sheet-1 {
-    min-height: 359px;
+    min-height: 691px;
   }
 
   .u-section-6 .u-layout-cell-1 {
@@ -687,7 +693,7 @@
 
 @media (max-width: 575px) {
   .u-section-6 .u-sheet-1 {
-    min-height: 689px;
+    min-height: 664px;
   }
 
   .u-section-6 .u-layout-wrap-1 {
@@ -711,6 +717,11 @@
     font-size: 0.75rem;
     width: auto;
     margin-top: 20px;
+  }
+
+  .u-section-6 .u-image-2 {
+    width: 340px;
+    height: 167px;
   }
 } .u-section-7 {
   background-image: url("images/ChatGPTImage2juin202623_01_34.png");
