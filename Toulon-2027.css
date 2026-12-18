@@ -197,7 +197,7 @@
 .u-section-3 .u-list-1 {
   grid-template-rows: repeat(3, auto);
   width: 1016px;
-  margin: 42px auto 0;
+  margin: 42px auto 60px;
 }
 
 .u-section-3 .u-repeater-1 {
@@ -297,18 +297,6 @@
   margin-left: 95px;
   margin-right: 1px;
   margin-bottom: 0;
-}
-
-.u-section-3 .u-btn-1 {
-  background-image: none;
-  border-style: none;
-  letter-spacing: 0px;
-  font-size: 1rem;
-  --radius: 50px;
-  text-transform: none;
-  font-weight: 700;
-  margin: 42px auto 60px;
-  padding: 7px 22px;
 }
 
 @media (max-width: 1199px) {
@@ -498,10 +486,6 @@
   .u-section-3 .u-icon-4 {
     margin-right: 278px;
   }
-
-  .u-section-3 .u-btn-1 {
-    margin-bottom: 42px;
-  }
 }
 
 @media (max-width: 575px) {
@@ -547,10 +531,6 @@
   .u-section-3 .u-text-7 {
     margin-top: -37px;
     margin-left: 60px;
-  }
-
-  .u-section-3 .u-btn-1 {
-    margin-top: 28px;
   }
 } .u-section-4 {
   background-image: url("images/Panoramaintrieurdunepatinoiremoderne.webp");
