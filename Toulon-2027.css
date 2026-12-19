@@ -1,5 +1,6 @@
  .u-section-1 {
   background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('images/Patinoireintrieurepanoramiqueclatante.webp');
+  background-position: 50% 50%;
 }
 
 .u-section-1 .u-sheet-1 {
@@ -22,10 +23,6 @@
 }
 
 @media (max-width: 1199px) {
-   .u-section-1 {
-    background-position: 50% 50%;
-  }
-
   .u-section-1 .u-sheet-1 {
     min-height: 545px;
   }
@@ -65,11 +62,15 @@
 
 @media (max-width: 575px) {
   .u-section-1 .u-sheet-1 {
-    min-height: 197px;
+    min-height: 597px;
   }
 
   .u-section-1 .u-text-1 {
     font-size: 2.25rem;
+  }
+
+  .u-section-1 .u-text-2 {
+    margin-bottom: 0;
   }
 } .u-section-2 {
   background-image: linear-gradient(#e0cfbe, #fef3ed);
@@ -110,6 +111,7 @@
 
 .u-section-2 .u-text-2 {
   font-size: 1.5rem;
+  font-weight: 400;
   margin: 24px 0 0;
 }
 
@@ -122,10 +124,6 @@
   .u-section-2 .u-icon-1 {
     margin-left: 143px;
   }
-
-  .u-section-2 .u-text-2 {
-    font-weight: 400;
-  }
 }
 
 @media (max-width: 991px) {
@@ -137,12 +135,17 @@
     padding: 30px;
   }
 
+  .u-section-2 .u-text-1 {
+    font-size: 3rem;
+  }
+
   .u-section-2 .u-icon-1 {
     margin-top: -123px;
     margin-left: 0;
   }
 
   .u-section-2 .u-text-2 {
+    font-size: 1.125rem;
     margin-top: 95px;
   }
 }
@@ -170,13 +173,13 @@
 
 @media (max-width: 575px) {
   .u-section-2 .u-sheet-1 {
-    min-height: 502px;
+    min-height: 528px;
   }
 
   .u-section-2 .u-group-1 {
-    margin-top: -36px;
-    margin-bottom: 52px;
-    min-height: 486px;
+    margin-top: 49px;
+    margin-bottom: 29px;
+    min-height: 449px;
   }
 
   .u-section-2 .u-container-layout-1 {
@@ -184,11 +187,17 @@
   }
 
   .u-section-2 .u-text-1 {
-    margin-top: 52px;
+    font-size: 2.25rem;
+    width: auto;
+    margin-top: 31px;
   }
 
   .u-section-2 .u-icon-1 {
     margin-left: 0;
+  }
+
+  .u-section-2 .u-text-2 {
+    font-size: 0.875rem;
   }
 }.u-section-3 .u-sheet-1 {
   min-height: 622px;
@@ -372,13 +381,20 @@
 }
 
 @media (max-width: 991px) {
+  .u-section-3 .u-sheet-1 {
+    min-height: 843px;
+  }
+
   .u-section-3 .u-list-1 {
-    width: 720px;
+    margin-right: initial;
+    margin-left: initial;
+    width: auto;
   }
 
   .u-section-3 .u-repeater-1 {
     grid-template-columns: 100%;
-    grid-auto-columns: calc(100% - 0px);
+    grid-auto-columns: calc(100% + 0px);
+    min-height: 741px;
   }
 
   .u-section-3 .u-container-layout-1 {
@@ -451,8 +467,8 @@
     min-height: 1145px;
   }
 
-  .u-section-3 .u-list-1 {
-    width: 540px;
+  .u-section-3 .u-repeater-1 {
+    grid-auto-columns: calc(100% - 0px);
   }
 
   .u-section-3 .u-container-layout-1 {
@@ -490,11 +506,15 @@
 
 @media (max-width: 575px) {
   .u-section-3 .u-sheet-1 {
-    min-height: 1316px;
+    min-height: 902px;
   }
 
   .u-section-3 .u-list-1 {
-    width: 340px;
+    margin-top: 56px;
+    margin-bottom: 47px;
+    width: auto;
+    margin-right: initial;
+    margin-left: initial;
   }
 
   .u-section-3 .u-icon-1 {
@@ -539,4 +559,22 @@
 
 .u-section-4 .u-sheet-1 {
   min-height: 50vh;
+}
+
+@media (max-width: 991px) {
+  .u-section-4 .u-sheet-1 {
+    min-height: 341px;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-4 .u-sheet-1 {
+    min-height: 256px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-4 .u-sheet-1 {
+    min-height: 161px;
+  }
 }

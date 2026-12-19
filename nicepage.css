@@ -47213,41 +47213,50 @@ a.u-link.u-text-hover-color-var.hover {
 }
 @media (max-width: 991px) {
   .u-footer .u-sheet-1 {
-    min-height: 618px;
+    min-height: 286px;
   }
 
   .u-footer .u-social-icons-1 {
-    margin-top: 140px;
+    margin-top: 211px;
     margin-right: auto;
+    margin-left: 291px;
   }
 
   .u-footer .u-image-1 {
     height: 158px;
-    margin-top: -176px;
+    margin-top: -215px;
+    margin-left: 79px;
   }
 }
 @media (max-width: 767px) {
+  .u-footer .u-social-icons-1 {
+    margin-left: 291px;
+  }
+
   .u-footer .u-image-1 {
     margin-top: 204px;
+    margin-left: 6px;
   }
 }
 @media (max-width: 575px) {
   .u-footer .u-sheet-1 {
-    min-height: 478px;
+    min-height: 110px;
   }
 
   .u-footer .u-social-icons-1 {
     height: 24px;
     width: 55px;
-    margin-top: 76px;
+    margin-top: 51px;
+    margin-right: 15px;
+    margin-left: auto;
   }
 
   .u-footer .u-image-1 {
     height: 64px;
-    margin-top: -88px;
-    margin-right: initial;
-    margin-left: initial;
-    width: auto;
+    width: 237px;
+    margin-top: -44px;
+    margin-bottom: 15px;
+    margin-left: 0;
   }
 }
 

@@ -1,5 +1,6 @@
  .u-section-1 {
   background-image: url("images/ChatGPTImage2juin202611_34_13.png");
+  background-position: 50% 50%;
 }
 
 .u-section-1 .u-sheet-1 {
@@ -32,7 +33,6 @@
 
 @media (max-width: 1199px) {
    .u-section-1 {
-    background-position: 50% 50%;
     background-size: 1538px 1154px;
   }
 
@@ -677,8 +677,15 @@
 }
 
 @media (max-width: 575px) {
+  .u-section-4 .u-sheet-1 {
+    min-height: 1047px;
+  }
+
   .u-section-4 .u-image-1 {
-    width: 340px;
+    min-height: 867px;
+    margin-right: initial;
+    margin-left: initial;
+    width: auto;
   }
 } .u-section-5 {
   background-image: linear-gradient(rgba(255, 255, 255, 1), rgba(254, 243, 232, 1));

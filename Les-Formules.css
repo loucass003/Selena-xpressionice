@@ -231,7 +231,7 @@
 
 @media (max-width: 991px) {
   .u-section-2 .u-sheet-1 {
-    min-height: 420px;
+    min-height: 564px;
   }
 
   .u-section-2 .u-image-1 {
@@ -258,6 +258,10 @@
     margin-top: 14px;
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .u-section-2 .u-group-2 {
+    margin-left: 43px;
   }
 
   .u-section-2 .u-container-layout-4 {
@@ -294,15 +298,11 @@
     padding-left: 10px;
     padding-right: 10px;
   }
-
-  .u-section-2 .u-text-1 {
-    font-size: 1.1111111111111112rem;
-  }
 }
 
 @media (max-width: 575px) {
   .u-section-2 .u-sheet-1 {
-    min-height: 652px;
+    min-height: 1066px;
   }
 
   .u-section-2 .u-image-1 {
@@ -313,13 +313,20 @@
     min-height: 503px;
   }
 
+  .u-section-2 .u-group-1 {
+    margin-top: -111px;
+    margin-right: 22px;
+    margin-bottom: 0;
+  }
+
   .u-section-2 .u-text-1 {
     width: 202px;
     margin-top: 16px;
   }
 
   .u-section-2 .u-group-2 {
-    margin-left: 86px;
+    margin-top: -70px;
+    margin-left: auto;
   }
 
   .u-section-2 .u-text-2 {
@@ -886,6 +893,16 @@
   font-weight: 700;
   font-size: 1rem;
   margin: 91px auto 60px;
+}
+
+@media (max-width: 575px) {
+  .u-section-6 .u-sheet-1 {
+    min-height: 146px;
+  }
+
+  .u-section-6 .u-btn-1 {
+    margin-top: 31px;
+  }
 } .u-section-7 {
   background-position: 50% 50%;
   background-repeat: no-repeat;
@@ -2142,8 +2159,18 @@
     height: 225px;
   }
 
+  .u-section-11 .u-text-2 {
+    width: auto;
+    margin-left: 15px;
+  }
+
   .u-section-11 .u-image-2 {
     height: 225px;
+  }
+
+  .u-section-11 .u-text-4 {
+    width: auto;
+    margin-left: 15px;
   }
 
   .u-section-11 .u-container-layout-3 {
@@ -2154,8 +2181,18 @@
     height: 225px;
   }
 
+  .u-section-11 .u-text-6 {
+    width: auto;
+    margin-left: 15px;
+  }
+
   .u-section-11 .u-image-4 {
     height: 225px;
+  }
+
+  .u-section-11 .u-text-8 {
+    width: auto;
+    margin-left: 15px;
   }
 }
 
@@ -2173,16 +2210,32 @@
     height: 169px;
   }
 
+  .u-section-11 .u-text-2 {
+    margin-left: 0;
+  }
+
   .u-section-11 .u-image-2 {
     height: 169px;
+  }
+
+  .u-section-11 .u-text-4 {
+    margin-left: 0;
   }
 
   .u-section-11 .u-image-3 {
     height: 169px;
   }
 
+  .u-section-11 .u-text-6 {
+    margin-left: 0;
+  }
+
   .u-section-11 .u-image-4 {
     height: 169px;
+  }
+
+  .u-section-11 .u-text-8 {
+    margin-left: 0;
   }
 }
 
@@ -2210,12 +2263,20 @@
     height: 106px;
   }
 
+  .u-section-11 .u-text-2 {
+    margin-left: 11px;
+  }
+
   .u-section-11 .u-container-layout-2 {
     padding-bottom: 29px;
   }
 
   .u-section-11 .u-image-2 {
     height: 106px;
+  }
+
+  .u-section-11 .u-text-4 {
+    margin-left: 11px;
   }
 
   .u-section-11 .u-container-layout-3 {
@@ -2226,12 +2287,20 @@
     height: 106px;
   }
 
+  .u-section-11 .u-text-6 {
+    margin-left: 11px;
+  }
+
   .u-section-11 .u-container-layout-4 {
     padding-bottom: 29px;
   }
 
   .u-section-11 .u-image-4 {
     height: 106px;
+  }
+
+  .u-section-11 .u-text-8 {
+    margin-left: 11px;
   }
 }
 
